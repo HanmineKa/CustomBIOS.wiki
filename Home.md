@@ -1,0 +1,19 @@
+### 
+***
+| 🔴 - Lmao "**NO**" | 🟠 - Not Tested | 🟡 - Need Special Attention | 🟢 - Worked |
+
+| 🀆 Vendor | ⚙️ Model | 🔧 Status |
+|--------|--------|--------|
+| ASUS | [PRIME B250-PLUS](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11.1) | 🟠 |
+| ASUS | [Z170M-PLUS](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11.0) | 🟢 |
+| ASUS | [VivoMini VC66](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11) | 🟢 |
+| ASUS | [X99-E WS/USB3.1](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09.3) | 🟢 |
+| ASUS | [Z97-PRO](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09.2) | 🟢 |
+| ASUS | [X99-A/USB 3.1](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09.1) | 🟢 |
+| ASUS | [X99-A](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09.0) | 🟢 |
+| ASUS | [ROG STRIX X99 GAMING](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09) | 🟢 |
+| ASUS | [P8P67 LE](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-08) | 🟢 |
+| ASRock | [H110M-HDV/D3](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.1) | 🟡 |
+| ASRock | [H110M-HDV R3.0](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.0) | 🟡 |
+| ASRock | [H110M-HDV](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11) | 🟡 |
+| Gigabyte | [GA-H61M-S2PV (rev. 2.2)](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Gigabyte-08) | 🟢 |
