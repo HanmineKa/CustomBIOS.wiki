@@ -4,7 +4,7 @@
 
 | 🀆 Vendor | ⚙️ Model | 🔧 Status |
 |--------|--------|--------|
-| ASUS | [PRIME B250-PLUS](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11.1) | 🟠 |
+| ASUS | [PRIME B250-PLUS](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11.1) | 🟢 |
 | ASUS | [Z170M-PLUS](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11.0) | 🟢 |
 | ASUS | [VivoMini VC66](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-11) | 🟢 |
 | ASUS | [X99-E WS/USB3.1](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09.3) | 🟢 |
