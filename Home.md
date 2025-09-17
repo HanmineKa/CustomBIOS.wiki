@@ -17,4 +17,5 @@
 | ASRock | [H110M-HDV R3.0](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.0) | 🟡 |
 | ASRock | [H110M-HDV](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11) | 🟡 |
 | BIOSTAR | [H310MHC2](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-11) | 🟢 |
+| BIOSTAR | [TB250-BTC PRO](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-11.0) | 🟠 |
 | Gigabyte | [GA-H61M-S2PV (rev. 2.2)](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Gigabyte-08) | 🟢 |
