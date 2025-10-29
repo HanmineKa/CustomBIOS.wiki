@@ -17,6 +17,7 @@
 | ASRock | [H110M-HDV/D3](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.1) | 🟡 |
 | ASRock | [H110M-HDV R3.0](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.0) | 🟡 |
 | ASRock | [H110M-HDV](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11) | 🟡 |
+| ASRock | [Fatal1ty Z170 Gaming K4](https://github.com/HanmineKa/CustomBIOS/releases/tag/Asrock-11.2) | 🟡 |
 | BIOSTAR | [H310MHC2](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-11) | 🟢 |
 | BIOSTAR | [TB250-BTC PRO](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-11.0) | 🟠 |
 | BIOSTAR | [H81MHV3](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-9) | 🟠 |
