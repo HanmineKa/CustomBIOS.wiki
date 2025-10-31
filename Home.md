@@ -14,6 +14,7 @@
 | ASUS | [X99-A](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09.0) | 🟢 |
 | ASUS | [ROG STRIX X99 GAMING](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-09) | 🟢 |
 | ASUS | [P8P67 LE](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/ASUS-08) | 🟢 |
+| ASUS | [ROG MAXIMUS VIII HERO ALPHA](https://github.com/HanmineKa/CustomBIOS/releases/tag/ASUS-11.3) | 🟠 |
 | ASRock | [H110M-HDV/D3](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.1) | 🟡 |
 | ASRock | [H110M-HDV R3.0](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11.0) | 🟡 |
 | ASRock | [H110M-HDV](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Asrock-11) | 🟡 |
