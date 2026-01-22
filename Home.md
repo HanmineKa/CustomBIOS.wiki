@@ -23,4 +23,4 @@
 | BIOSTAR | [TB250-BTC PRO](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-11.0) | 🟠 |
 | BIOSTAR | [H81MHV3](https://github.com/HanmineKa/CustomBIOS/releases/tag/BIOSTAR-9) | 🟠 |
 | Gigabyte | [GA-H61M-S2PV (rev. 2.2)](https://github.com/HanmineKa/Modded-bios-archive/releases/tag/Gigabyte-08) | 🟢 |
-| MSI | [Infinite S 9th](https://github.com/HanmineKa/CustomBIOS/releases/tag/MSI-11) | 🟢 |
+| MSI | [Infinite S 9th](https://github.com/HanmineKa/CustomBIOS/releases/tag/MSI-11) | 🔴 |
